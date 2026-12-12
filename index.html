@@ -1,46 +1,237 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f5ef">
-  <meta name="description" content="NOVA is an independent creative studio shaping clear strategy, expressive design and thoughtful digital experiences.">
-  <title>NOVA Studio — Ideas made meaningful</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f4ff">
+  <meta name="description" content="My Web Development and Designing Internship Projects - OASIS INFOBYTE.">
+  <title>My Projects | OASIS INFOBYTE</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f7f4ff;
+      color: #242039;
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 25px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 800;
+      color: #7046c7;
+      letter-spacing: 1px;
+    }
+
+    .tag {
+      background: #ebe3ff;
+      color: #7046c7;
+      padding: 9px 17px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 85px 20px 55px;
+    }
+
+    .hero small {
+      color: #8057ce;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 65px);
+      line-height: 1.15;
+      margin: 20px 0;
+    }
+
+    .hero h1 span {
+      color: #8057ce;
+    }
+
+    .hero p {
+      color: #777187;
+      font-size: 17px;
+      line-height: 1.8;
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .projects {
+      max-width: 1100px;
+      margin: 20px auto 90px;
+      padding: 0 25px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 35px;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #eee8fa;
+      border-radius: 22px;
+      padding: 30px 25px;
+      box-shadow: 0 12px 35px rgba(73, 48, 120, 0.07);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 18px 40px rgba(73, 48, 120, 0.13);
+    }
+
+    .number {
+      font-size: 14px;
+      color: #8057ce;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .card h3 {
+      font-size: 22px;
+      margin: 18px 0 12px;
+    }
+
+    .card p {
+      color: #777187;
+      font-size: 14px;
+      line-height: 1.7;
+      min-height: 72px;
+    }
+
+    .btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: #8057ce;
+      color: white;
+      padding: 13px;
+      border-radius: 12px;
+      margin-top: 25px;
+      font-weight: 700;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #623bb0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #888197;
+      border-top: 1px solid #e9e2f4;
+      font-size: 13px;
+    }
+
+    @media (max-width: 800px) {
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 55px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<header class="header"><nav class="nav wrap" aria-label="Main navigation">
-  <a class="logo" href="#home"><span class="logo-icon">N</span> nova<span>.</span></a>
-  <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-  <div class="nav-menu"><a href="#services">What we do</a><a href="#work">Our approach</a><a href="#about">About</a><a href="#stories">Stories</a></div>
-  <a class="nav-button" href="#contact">Let’s talk <b>↗</b></a>
-</nav></header>
-<main id="home">
-<section class="hero wrap">
- <div class="hero-content"><div class="eyebrow"><i></i> INDEPENDENT CREATIVE STUDIO <span>✳</span></div>
-  <h1>Good ideas<br>deserve to <em>stand out.</em></h1>
-  <p class="hero-lead">We turn ambitious ideas into clear, memorable digital experiences — with strategy, design and technology working beautifully together.</p>
-  <div class="hero-actions"><a class="btn btn-dark" href="#services">Explore our work <span>↗</span></a><a class="under-link" href="#about">A little about us <span>→</span></a></div>
-  <div class="hero-note"><div class="mini-avatars"><span>✦</span><span>✳</span><span>◒</span></div><p><b>Small studio. Big-picture thinking.</b><small>Curious minds, thoughtful outcomes.</small></p></div>
- </div>
- <div class="hero-visual" aria-label="Abstract NOVA creative studio artwork" role="img"><div class="visual-grid"></div><div class="sun"></div><div class="ring ring-a"></div><div class="ring ring-b"></div><div class="floating f-top"><small>OUR MINDSET</small><b>Think<br>different.</b><span>↗</span></div><div class="floating f-bottom"><span class="spark">✳</span><div><small>FROM IDEA TO IMPACT</small><b>Make it meaningful.</b></div></div><div class="vertical-label">CREATIVITY IN MOTION · EST. 2026</div></div>
-</section>
-<section class="ticker"><div class="wrap ticker-inner"><span>STRATEGY</span><i>✳</i><span>IDENTITY</span><i>✳</i><span>DIGITAL</span><i>✳</i><span>EXPERIENCE</span><i>✳</i><span>STRATEGY</span></div></section>
-<section class="section wrap" id="services"><div class="section-head"><div><p class="eyebrow">WHAT WE DO</p><h2>Thoughtful by design.<br><em>Distinctive by nature.</em></h2></div><p class="section-summary">The right mix of clear thinking and creative craft to help your next chapter take shape.</p></div>
- <div class="services"><article class="service s-lilac"><div class="service-top"><span class="service-icon">✳</span><span>01 / DISCOVER</span></div><h3>Find your<br>direction.</h3><p>We get to the heart of your idea, define what matters and build a strong foundation for what comes next.</p><a href="#contact" aria-label="Talk to us about strategy">Explore service <b>↗</b></a></article>
- <article class="service s-peach"><div class="service-top"><span class="service-icon">◒</span><span>02 / DESIGN</span></div><h3>Make it<br>memorable.</h3><p>From visual identity to digital interfaces, we create experiences with personality, clarity and purpose.</p><a href="#contact" aria-label="Talk to us about design">Explore service <b>↗</b></a></article>
- <article class="service s-mint"><div class="service-top"><span class="service-icon">⌘</span><span>03 / BUILD</span></div><h3>Bring it<br>to life.</h3><p>We build responsive, accessible digital experiences that feel effortless on every screen.</p><a href="#contact" aria-label="Talk to us about development">Explore service <b>↗</b></a></article></div>
-</section>
-<section class="approach" id="work"><div class="wrap approach-grid"><div><p class="eyebrow">THE NOVA APPROACH</p><h2>Less noise.<br><em>More meaning.</em></h2><p class="approach-copy">Great creative work is not just about looking good. It should make things clearer, connect with people and move an idea forward.</p><a class="btn btn-light" href="#contact">Let’s create something <span>↗</span></a></div><div class="steps"><article><span>01</span><div><h3>Listen closely</h3><p>Understand the people, purpose and possibility behind every brief.</p></div><b>↗</b></article><article><span>02</span><div><h3>Think it through</h3><p>Find the simplest, strongest way to bring the idea to life.</p></div><b>↗</b></article><article><span>03</span><div><h3>Make it matter</h3><p>Craft the details and deliver an experience built to connect.</p></div><b>↗</b></article></div></div></section>
-<section class="about wrap" id="about"><div class="about-art"><div class="about-circle"><span>MAKE<br>ROOM FOR<br><em>NEW.</em></span><b>✳</b></div><small>GOOD THINGS START WITH CURIOSITY.</small></div><div class="about-text"><p class="eyebrow">A LITTLE ABOUT NOVA</p><h2>Curiosity is our<br>creative <em>superpower.</em></h2><p>We are an independent creative studio for people and brands ready to take their next step. We bring together thoughtful planning, fresh perspectives and purposeful design.</p><p>Whether you are starting from scratch or looking for a fresh direction, we believe the process should feel collaborative, considered and full of possibility.</p><a class="under-link" href="#contact">Get to know us <span>→</span></a></div></section>
-<section class="testimonial" id="stories"><div class="wrap testimonial-inner"><div><p class="eyebrow">KIND WORDS</p><h2>Good work.<br><em>Good people.</em></h2></div><div class="quote-box"><div class="stars">★★★★★</div><blockquote>“NOVA brought clarity to our ideas and made the whole process feel effortless. The result was thoughtful, distinctive and exactly what we needed.”</blockquote><div class="person"><span>RK</span><p><b>Riya K.</b><small>Founder, The Good Edit</small></p><i>CLIENT STORY</i></div></div></div></section>
-<section class="contact" id="contact"><div class="wrap contact-inner"><p class="eyebrow">HAVE A GOOD ONE IN MIND?</p><h2>Let’s make<br><em>it happen.</em></h2><p>Tell us what you are dreaming up. We would love to hear about it.</p><a class="btn btn-cream" href="mailto:hello@nova.example">hello@nova.example <span>↗</span></a><div class="contact-stamp">N<br><small>✳</small></div></div></section>
-</main>
-<footer class="footer"><div class="wrap footer-main"><a class="logo" href="#home"><span class="logo-icon">N</span> nova<span>.</span></a><p>Thoughtful ideas for a<br>world that never stands still.</p><div class="footer-nav"><a href="#services">Services</a><a href="#about">About</a><a href="#stories">Stories</a><a href="mailto:hello@nova.example">Email</a></div><div class="social"><a href="https://www.linkedin.com/" aria-label="LinkedIn">in</a><a href="https://www.instagram.com/" aria-label="Instagram">ig</a><a href="https://github.com/" aria-label="GitHub">gh</a></div></div><div class="wrap footer-bottom"><span>© 2026 NOVA Studio. All rights reserved.</span><span>Made with intention <b>✳</b></span><a href="#home">Back to top ↑</a></div></footer>
-<script>
-const toggle=document.querySelector('.menu-toggle'),menu=document.querySelector('.nav-menu');
-toggle.addEventListener('click',()=>{const open=menu.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'✕':'☰'});
-menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰'}));
-</script>
-</body></html>
+
+  <header>
+    <div class="logo">MY PROJECTS.</div>
+    <div class="tag">OASIS INFOBYTE</div>
+  </header>
+
+  <section class="hero">
+    <small>Web Development & Designing</small>
+
+    <h1>My Creative <span>Projects</span></h1>
+
+    <p>
+      Welcome to my project showcase! Explore the websites
+      I created as part of my OASIS INFOBYTE Web Development
+      and Designing Internship — Level 1.
+    </p>
+  </section>
+
+  <section class="projects">
+    <h2 class="section-title">Explore My Work</h2>
+
+    <div class="project-grid">
+
+      <div class="card">
+        <div class="number">PROJECT 01</div>
+        <h3>NOVA Landing Page</h3>
+        <p>
+          A modern and creative landing page designed
+          with HTML5 and CSS3.
+        </p>
+        <a class="btn"
+           href="WebDev-L1-LandingPage/">
+          View Project →
+        </a>
+      </div>
+
+      <div class="card">
+        <div class="number">PROJECT 02</div>
+        <h3>Personal Portfolio</h3>
+        <p>
+          A personal portfolio website showcasing
+          my skills, projects and profile.
+        </p>
+        <a class="btn"
+           href="WebDev-L1-PersonalPortfolio/">
+          View Project →
+        </a>
+      </div>
+
+      <div class="card">
+        <div class="number">PROJECT 03</div>
+        <h3>Temperature Converter</h3>
+        <p>
+          A temperature conversion website supporting
+          Celsius, Fahrenheit and Kelvin.
+        </p>
+        <a class="btn"
+           href="WebDev-L1-TemperatureConverter/">
+          View Project →
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2026 | OASIS INFOBYTE Internship | Web Development & Designing
+  </footer>
+
+</body>
+</html>
