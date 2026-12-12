@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Convert temperatures between Celsius, Fahrenheit and Kelvin.">
+  <title>Degree — Temperature Converter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span>°</span> degree</a><span class="top-label">A LITTLE TOOL FOR BIG TEMPERATURES</span></header>
+<main class="page">
+  <section class="intro"><p class="eyebrow"><span></span> TEMPERATURE, SIMPLIFIED</p><h1>Make every<br>degree <em>count.</em></h1><p>Convert temperatures with confidence. A clean, simple tool for Celsius, Fahrenheit, and Kelvin.</p></section>
+  <section class="converter" aria-labelledby="converter-title">
+    <div class="card-heading"><div><span class="step">01 / CONVERT</span><h2 id="converter-title">Your temperature</h2></div><div class="thermo-icon">♨</div></div>
+    <form id="converter-form" novalidate>
+      <label for="temperature">Enter a value</label>
+      <div class="input-row"><input id="temperature" type="number" step="any" inputmode="decimal" placeholder="e.g. 25" autocomplete="off"><select id="from-unit" aria-label="Input temperature unit"><option value="C">°C Celsius</option><option value="F">°F Fahrenheit</option><option value="K">K Kelvin</option></select></div>
+      <p class="hint">Choose the unit of the temperature you entered.</p>
+      <button type="submit" class="convert-button">Convert temperature <span>↗</span></button>
+      <p id="error" class="error" role="alert" aria-live="polite"></p>
+    </form>
+    <div class="results" aria-live="polite">
+      <div class="results-heading"><span class="step">02 / YOUR RESULTS</span><span class="result-status"><i></i> READY WHEN YOU ARE</span></div>
+      <div class="result-grid">
+        <article class="result-card primary-result"><span>Celsius</span><strong id="celsius">—</strong><small>°C</small></article>
+        <article class="result-card"><span>Fahrenheit</span><strong id="fahrenheit">—</strong><small>°F</small></article>
+        <article class="result-card"><span>Kelvin</span><strong id="kelvin">—</strong><small>K</small></article>
+      </div>
+      <p class="result-note" id="result-note">Your converted values will appear here.</p>
+    </div>
+  </section>
+  <section class="info"><div><span class="info-icon">✳</span><h3>Accurate by design</h3><p>Conversions use standard temperature formulas and display values to two decimal places.</p></div><div><span class="info-icon">⌁</span><h3>Built for everyone</h3><p>A responsive layout keeps the converter clear on phones, tablets, and desktops.</p></div><div><span class="info-icon">°</span><h3>Below absolute zero?</h3><p>Temperatures below 0 K are not physically valid and are checked before conversion.</p></div></section>
+</main>
+<footer class="footer"><span>° degree</span><span>Made for curious minds · 2026</span></footer>
+<script src="script.js"></script>
+</body></html>
