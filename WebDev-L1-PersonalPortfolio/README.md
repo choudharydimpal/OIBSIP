@@ -1,33 +1,46 @@
-Choudhary Dimpalkumari Indal — Internship Portfolio (Task 2)
+# Choudhary Dimpalkumari Indal — Internship Portfolio (Task 2)
+
 A responsive personal portfolio made with HTML5 and CSS3, with small JavaScript enhancements for icons and mobile navigation.
-Features covered
-Hero/profile section with name, role and an illustrated avatar placeholder
-About Me section
-Technical skills grid: HTML5, CSS3, JavaScript, Java, Python, MySQL, DBMS, Git & GitHub
-Two project cards with descriptions and GitHub source-code placeholders
-Contact section with name, email, LinkedIn and GitHub icons/links
-Smooth-scroll navigation and responsive desktop/mobile layout
-Consistent cream, mint and teal branding
-Run locally
-Extract the ZIP.
-Open `index.html` in a browser.
-Internet access is required for Google Fonts and Lucide icons.
-Personal links
-Name: Choudhary Dimpalkumari Indal
-Email: rrpan254@gmail.com
-LinkedIn: https://www.linkedin.com/in/dimpal-choudhary-593462449
-GitHub: replace the temporary `https://github.com/` links in `index.html` with your personal GitHub profile or repository URLs once you have them.
-Before submitting
-Replace the `#` Live demo links with your published project URLs when available. Add your actual GitHub repository URLs to each project's Source code link.
 
-Task 2 checklist
-Profile/hero: name, role title and illustrated avatar placeholder.
-About Me: concise introduction and interests.
-Skills: icon-based grid for HTML5, CSS3, JavaScript, Java, Python, MySQL, DBMS, and Git & GitHub.
-Projects: two project cards with descriptions, Live Demo placeholders, and GitHub Source Code links.
-Contact: name, email, LinkedIn and GitHub icons/links.
-Smooth-scroll navigation and responsive desktop/mobile styling.
-Consistent cream, mint and teal branding throughout.
-Note: Live Demo and Source Code links are placeholders until the projects are published to GitHub Pages/GitHub.
+## Features Covered
 
-Avatar note: The profile picture is an illustrated avatar used as a visual placeholder. Replace it with your own professional photo if you want a real photograph.
+- Hero/profile section with name, role and illustrated avatar.
+- About Me section.
+- Technical skills grid: HTML5, CSS3, JavaScript, Java, Python, MySQL, DBMS, Git & GitHub.
+- Two project cards with descriptions and working GitHub source-code links.
+- Contact section with name, email, LinkedIn and GitHub icons.
+- LinkedIn and GitHub contact details displayed as non-clickable text.
+- Smooth-scroll navigation and responsive desktop/mobile layout.
+- Consistent cream, mint and teal branding.
+
+## Run Locally
+
+1. Download or extract the project folder.
+2. Open `index.html` in a browser.
+3. Internet access is required for Google Fonts and Lucide icons.
+
+## Personal Links
+
+- Name: Choudhary Dimpalkumari Indal
+- Email: rrpan254@gmail.com
+- LinkedIn: dimpalkumari-choudhary
+- GitHub: choudharydimpal
+
+## Project Links
+
+- NOVA Landing Page: https://choudharydimpal.github.io/OIBSIP/WebDev-L1-LandingPage/
+- Temperature Converter: https://choudharydimpal.github.io/OIBSIP/WebDev-L1-TemperatureConverter/
+
+## Task 2 Checklist
+
+- Profile/hero: name, role title and illustrated avatar.
+- About Me: concise introduction and interests.
+- Skills: icon-based grid.
+- Projects: two project cards with descriptions, Live Demo and GitHub Source Code links.
+- Contact: name, email, LinkedIn and GitHub icons.
+- Smooth-scroll navigation and responsive desktop/mobile styling.
+- Consistent cream, mint and teal branding throughout.
+
+## Note
+
+The profile picture is an illustrated avatar used as a visual placeholder. It can be replaced with a professional photograph.
