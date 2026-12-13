@@ -40,3 +40,11 @@ A responsive personal portfolio made with HTML5 and CSS3, with small JavaScript 
 - Smooth-scroll navigation and responsive desktop/mobile styling.
 - Consistent cream, mint and teal branding throughout.
 
+## 🖼️ Screenshots
+
+### Desktop View
+![Desktop](Desktop.jpeg)
+
+### Mobile View
+![Mobile](Mobile.jpeg)
+
