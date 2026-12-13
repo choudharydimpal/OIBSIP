@@ -1,4 +1,4 @@
-# Choudhary Dimpalkumari Indal — Internship Portfolio (Task 2)
+# Choudhary Dimpalkumari Indal — Internship Portfolio Level 1 - (Task 2)
 
 A responsive personal portfolio made with HTML5 and CSS3, with small JavaScript enhancements for icons and mobile navigation.
 
