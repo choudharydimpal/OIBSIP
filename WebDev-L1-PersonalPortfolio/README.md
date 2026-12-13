@@ -15,9 +15,7 @@ A responsive personal portfolio made with HTML5 and CSS3, with small JavaScript 
 
 ## Run Locally
 
-1. Download or extract the project folder.
 2. Open `index.html` in a browser.
-3. Internet access is required for Google Fonts and Lucide icons.
 
 ## Personal Links
 
@@ -28,6 +26,7 @@ A responsive personal portfolio made with HTML5 and CSS3, with small JavaScript 
 
 ## Project Links
 
+- Personal Portfolio: https://choudharydimpal.github.io/OIBSIP/WebDev-L1-PersonalPortfolio/
 - NOVA Landing Page: https://choudharydimpal.github.io/OIBSIP/WebDev-L1-LandingPage/
 - Temperature Converter: https://choudharydimpal.github.io/OIBSIP/WebDev-L1-TemperatureConverter/
 
@@ -41,6 +40,3 @@ A responsive personal portfolio made with HTML5 and CSS3, with small JavaScript 
 - Smooth-scroll navigation and responsive desktop/mobile styling.
 - Consistent cream, mint and teal branding throughout.
 
-## Note
-
-The profile picture is an illustrated avatar used as a visual placeholder. It can be replaced with a professional photograph.
