@@ -1,11 +1,7 @@
-OIBSIP TASK 1 — NOVA CREATIVE STUDIO LANDING PAGE
+OIBSIP Level 1  
+TASK 1 — NOVA LANDING PAGE
 
 A polished, responsive landing page built with HTML5, CSS3 and a small JavaScript enhancement for the mobile navigation menu.
-
-HOW TO RUN
-1. Extract this ZIP file.
-2. Open the OIBSIP_Task1_NOVA_Landing_Page folder.
-3. Double-click index.html to open it in a browser.
 
 SECTIONS
 - Sticky navigation and mobile menu
@@ -22,3 +18,6 @@ NOTES BEFORE SUBMISSION
 - LinkedIn, Instagram and GitHub links currently point to their generic homepages; replace them with profile URLs if required.
 - Google Fonts are loaded online; system sans-serif fallbacks are provided by the CSS.
 - No build tools or installation are required.
+
+LIVE SITE
+https://choudharydimpal.github.io/OIBSIP/WebDev-L1-LandingPage/
