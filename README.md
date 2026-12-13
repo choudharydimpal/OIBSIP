@@ -1,41 +1,106 @@
-# OIBSIP
+# 🌐 OASIS INFOBYTE – Web Development & Web Designing Internship
 
-My work for the **Oasis Infobyte Internship Program**.
+Welcome to my **Oasis Infobyte Web Development & Web Designing Internship Projects Repository!**
 
-- **Track:** Web Development & Web Designing
-- **Level completed:** Level 1 (all 3 tasks)
-- **Built with:** HTML5, CSS3 and JavaScript
+This repository showcases the projects I completed during my Level 1 internship. Through these projects, I applied my knowledge of HTML, CSS, and JavaScript to build responsive, interactive, and user-friendly websites.
 
-## 📂 Projects
+---
 
-| # | Project | What it is | Tech | Folder |
-|---|---|---|---|---|
-| 1 | **NOVA Creative Studio Landing Page** | A modern and responsive landing page for a creative studio | HTML5, CSS3, JavaScript | [WebDev-L1-LandingPage](WebDev-L1-LandingPage/) |
-| 2 | **Personal Portfolio** | A personal portfolio showcasing my introduction, skills and projects | HTML5, CSS3, JavaScript | [WebDev-L1-PersonalPortfolio](WebDev-L1-PersonalPortfolio/) |
-| 3 | **Temperature Converter Website** | Converts temperatures between Celsius, Fahrenheit and Kelvin | HTML5, CSS3, JavaScript | [WebDev-L1-TemperatureConverter](WebDev-L1-TemperatureConverter/) |
+## 👩‍💻 About Me
 
-Each project folder contains its own `README.md` with project details, features, screenshots and instructions on how to run it.
+Hello! I am **Choudhary Dimpalkumari Indal**, a Web Development & Web Designing Intern at Oasis Infobyte.
 
-## ▶️ How to Run Any Project
+I am passionate about web development and enjoy creating modern, attractive, and user-friendly websites. This internship has provided me with an opportunity to improve my technical skills and gain practical experience by working on real-world projects.
 
-1. Clone this repository:
+## 📋 Internship Details
 
-   `git clone https://github.com/choudharydimpal/OIBSIP.git`
+| Details | Information |
+|---|---|
+| Organization | Oasis Infobyte |
+| Internship Domain | Web Development & Web Designing |
+| Internship Level | Level 1 |
+| Intern Name | Choudhary Dimpalkumari Indal |
+| GitHub Repository | [OIBSIP](https://github.com/choudharydimpal/OIBSIP) |
 
-2. Open the desired project folder.
-3. Double-click `index.html` to open the website in your browser.
+---
 
-   Or use the **Live Server** extension in Visual Studio Code.
+## 🚀 Projects Overview
 
-## 🌐 Live Projects
+Below are the three projects completed as part of my Level 1 internship.
 
-- [NOVA Landing Page](https://choudharydimpal.github.io/OIBSIP/WebDev-L1-LandingPage/)
-- [Personal Portfolio](WebDev-L1-PersonalPortfolio/)
-- [Temperature Converter](https://choudharydimpal.github.io/OIBSIP/WebDev-L1-TemperatureConverter/)
+| No. | Project Name | Description | Technologies Used | Live Demo |
+|:---:|---|---|---|---|
+| 01 | **NOVA Creative Studio Landing Page** | A modern and responsive landing page designed for a creative studio, featuring an attractive layout and user-friendly sections. | HTML5, CSS3, JavaScript | [View Website](https://choudharydimpal.github.io/OIBSIP/WebDev-L1-LandingPage/) |
+| 02 | **Personal Portfolio Website** | A personal portfolio website showcasing my introduction, skills, projects, and professional profile. | HTML5, CSS3, JavaScript | [View Website](https://choudharydimpal.github.io/OIBSIP/WebDev-L1-PersonalPortfolio/) |
+| 03 | **Temperature Converter Website** | An interactive temperature conversion website that allows users to convert values between different temperature units. | HTML5, CSS3, JavaScript | [View Website](https://choudharydimpal.github.io/OIBSIP/WebDev-L1-TemperatureConverter/) |
 
-## 👤 Author
+---
 
-**Choudhary Dimpalkumari Indal**
+## 🛠️ Technologies & Tools Used
+
+The following technologies and tools were used to develop these projects:
+
+- **HTML5** – For creating the structure of web pages.
+- **CSS3** – For styling, layouts, and responsive designs.
+- **JavaScript** – For interactive features and functionality.
+- **GitHub** – For source code management and project hosting.
+- **GitHub Pages** – For deploying live websites.
+
+---
+
+## 📂 Repository Structure
+
+```text
+OIBSIP/
+│
+├── README.md
+│
+├── WebDev-L1-LandingPage/
+│   ├── index.html
+│   ├── style.css
+│   ├── README.md
+│   └── screenshots/
+│
+├── WebDev-L1-PersonalPortfolio/
+│   ├── index.html
+│   ├── style.css
+│   ├── README.md
+│   └── screenshots/
+│
+└── WebDev-L1-TemperatureConverter/
+    ├── index.html
+    ├── style.css
+    ├── script.js
+    ├── README.md
+    └── screenshots/
+```
+
+*Note: The actual files and folder names may vary according to each project's implementation.*
+
+---
+
+## 🎯 Learning Outcomes
+
+During this internship, I gained practical experience in:
+
+- Creating responsive and user-friendly web pages.
+- Structuring websites using HTML5.
+- Designing attractive layouts using CSS3.
+- Adding interactive functionality using JavaScript.
+- Managing project files and repositories using GitHub.
+- Deploying websites using GitHub Pages.
+
+---
+
+## 🙏 Acknowledgement
+
+I would like to express my sincere gratitude to **Oasis Infobyte** for providing me with this valuable internship opportunity.
+
+This experience helped me strengthen my web development skills, improve my practical knowledge, and gain confidence in building real-world projects.
+
+---
+
+## 📬 Connect With Me
 
 - **GitHub:** [choudharydimpal](https://github.com/choudharydimpal)
 
@@ -43,4 +108,6 @@ Each project folder contains its own `README.md` with project details, features,
 
 **Thank you for visiting my repository!**
 
-#OasisInfobyte #WebDevelopment #WebDesign #Internship
+⭐ If you find my projects interesting, feel free to explore the projects and live demos.
+
+#OasisInfobyte #WebDevelopment #WebDesign #HTML #CSS #JavaScript #Internship
