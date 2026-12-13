@@ -21,3 +21,11 @@ NOTES BEFORE SUBMISSION
 
 LIVE SITE
 https://choudharydimpal.github.io/OIBSIP/WebDev-L1-LandingPage/
+
+## 🖼️ Screenshots
+
+### Desktop View
+![Desktop](Desktop.png)
+
+### Mobile View
+![Mobile](Mobile.png)
