@@ -102,10 +102,10 @@ This experience helped me strengthen my web development skills, improve my pract
 
 ## 📬 Connect With Me
 
-GitHub: choudharydimpal
+- **GitHub:** [choudharydimpal](https://github.com/choudharydimpal)
+- **LinkedIn:** [Choudhary Dimpalkumari Indal](https://www.linkedin.com/in/dimpalkumari-choudhary-593462449/)
 
-LinkedIn: Choudhary Dimpalkumari Indal
-
+---
 
 **Thank you for visiting my repository!**
 
