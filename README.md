@@ -100,12 +100,6 @@ This experience helped me strengthen my web development skills, improve my pract
 
 ---
 
-## 📬 Connect With Me
-
-- **GitHub:** [choudharydimpal](https://github.com/choudharydimpal)
-
----
-
 **Thank you for visiting my repository!**
 
 ⭐ If you find my projects interesting, feel free to explore the projects and live demos.
